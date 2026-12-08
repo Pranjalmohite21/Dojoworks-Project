@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "title": "Weather Forecasting App",
+        "description": "An application that displays real-time weather information.",
+        "link": "https://github.com/user/weather-app",
+        "status": "Pending",
+        "feedback": ""
+    },
+    {
+        "id": 2,
+        "title": "Student Management System",
+        "description": "A system to manage student records and academic information.",
+        "link": "https://github.com/user/student-management",
+        "status": "Approved",
+        "feedback": "Good work! Everything looks fine."
+    },
+    {
+        "id": 3,
+        "title": "E-commerce Website",
+        "description": "An online shopping platform built using React.",
+        "link": "https://github.com/user/ecommerce",
+        "status": "Changes Requested",
+        "feedback": "Please improve the product filtering functionality."
+    }
+]
